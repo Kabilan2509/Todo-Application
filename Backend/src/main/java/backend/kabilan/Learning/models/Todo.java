@@ -13,22 +13,10 @@ public class Todo {
     @Id
     @GeneratedValue
     Long id;
-    @NotNull
-    @NotBlank
     @Schema(name = "title", example = "Complete Spring Boot")
     String title;
     String description;
     Boolean isCompleted;
-    @Email
-    String email;
-
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
-    }
 
     public Long getId() {
         return id;
@@ -54,11 +42,11 @@ public class Todo {
         this.description = description;
     }
 
-    public Boolean getCompleted() {
+    public Boolean getIsCompleted() {
         return isCompleted;
     }
 
-    public void setCompleted(Boolean completed) {
+    public void setIsCompleted(Boolean completed) {
         isCompleted = completed;
     }
 }
