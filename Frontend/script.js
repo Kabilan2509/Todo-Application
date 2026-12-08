@@ -1,5 +1,5 @@
 // Shared script for login, register, and todos pages
-const SERVER_URL = "http://localhost:8080";
+const SERVER_URL = "http://localhost:3000";
 const token = localStorage.getItem("token");
 
 // Login page logic
